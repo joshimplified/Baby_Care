@@ -100,19 +100,18 @@ button:hover {
   height: 120px;
 }
 
-#imgabt {
-    display: flex;
-    align-items: middle;
-    width: 100%;
+.imgabt {
+    height: auto;
+    width: 1359px;
 }
 
-#imgp {
+.imgp {
     display: flex;
     margin-right: 20%;
     width: 80px;
     height: auto;
 }
 
-section p {
-    text-align: right;
+.abtp {
+    text-align: left;
 }
